@@ -138,6 +138,7 @@ const Contact = () => {
       color: 'hover:bg-red-200 hover:text-red-900',
     },
   ];
+  const phoneNumbers = ['+998 90 264 50 05', '+998 94 570 44 11'];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -217,22 +218,22 @@ const Contact = () => {
                 </motion.a>
               ))}
 
-              {/* Phone */}
-              <motion.a
-                href="tel:+998902645005"
-                variants={itemVariants}
-                whileHover={{ scale: 1.02, x: 5 }}
-                whileTap={{ scale: 0.98 }}
-                className="flex items-center gap-4 p-6 bg-white border border-red-200 rounded-2xl text-red-800 transition-all duration-300 hover:bg-red-200 hover:text-red-900"
-              >
-                <div className="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center">
-                  <Phone size={24} />
-                </div>
-                <div className="text-lg font-medium leading-tight">
-                  <div>+998 90 264 50 05</div>
-                  <div>+998 94 570 44 11</div>
-                </div>
-              </motion.a>
+              {/* Phones */}
+              {phoneNumbers.map((phone) => (
+                <motion.a
+                  key={phone}
+                  href={`tel:${phone.replace(/\s/g, '')}`}
+                  variants={itemVariants}
+                  whileHover={{ scale: 1.02, x: 5 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="flex items-center gap-4 p-6 bg-white border border-red-200 rounded-2xl text-red-800 transition-all duration-300 hover:bg-red-200 hover:text-red-900"
+                >
+                  <div className="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center">
+                    <Phone size={24} />
+                  </div>
+                  <div className="text-lg font-medium leading-tight">{phone}</div>
+                </motion.a>
+              ))}
             </motion.div>
 
             {/* Contact Form */}
