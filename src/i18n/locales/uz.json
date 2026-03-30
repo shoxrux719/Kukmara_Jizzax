@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "name": "KUKMARA JIZZAX"
+  },
+  "nav": {
+    "home": "Bosh Sahifa",
+    "about": "Biz Haqimizda",
+    "products": "Katalog",
+    "branches": "Filiallar",
+    "contact": "Bog'lanish"
+  },
+  "hero": {
+    "title": "KUKMARA JIZZAX",
+    "subtitle": "Idish-tovoq va uy-ro'zg'or buyumlari do'koni: tovalar, qozonlar, choynaklar, termoslar, savatlar va oshxona aksessuarlari.",
+    "viewCollection": "Manzilni Ko'rish",
+    "contactUs": "Bog'lanish"
+  },
+  "products": {
+    "title": "Mashhur Kategoriyalar",
+    "pans": {
+      "title": "Tovalar Va Idishlar To'plami",
+      "description": "Har kuni pishirish uchun mos, chidamli antikuyish qoplamali va quyma idishlar."
+    },
+    "kettles": {
+      "title": "Choynaklar Va Damlama Choynaklar",
+      "description": "Qulay tutqichli va bir tekis qiziydigan zamonaviy choynaklar har bir choy damlash jarayoni uchun."
+    },
+    "thermoses": {
+      "title": "Termoslar Va Termo Idishlar",
+      "description": "Ichimlik va taom haroratini uzoq vaqt saqlab turadigan ishonchli termo yechimlar."
+    },
+    "homeItems": {
+      "title": "Oshxona Va Uy Aksessuarlari",
+      "description": "Saqlash savatlari, servis buyumlari va oshxonani tartibli qilish uchun kerakli foydali anjomlar."
+    }
+  },
+  "about": {
+    "title": "Biz Haqimizda",
+    "description": "KUKMARA JIZZAX har kunlik foydalanish uchun sifatli idish-tovoq va uy-ro'zg'or buyumlarini taklif etadi. Biz mustahkam, qulay va chiroyli mahsulotlarni tanlaymiz.",
+    "quality": "Tasdiqlangan Sifat",
+    "qualityDesc": "Issiqqa chidamli materiallar va uzoq xizmat muddati",
+    "design": "Samarali Pishirish",
+    "designDesc": "Bir tekis qiziydigan va foydalanishga qulay mahsulotlar",
+    "service": "Tez Yetkazib Berish",
+    "serviceDesc": "Tezkor maslahat, yangilangan zaxira va ishonchli yetkazib berish"
+  },
+  "branches": {
+    "title": "Bizning Manzil",
+    "addressLabel": "Manzil",
+    "phoneLabel": "Telefon",
+    "branch1": {
+      "name": "KUKMARA JIZZAX Do'koni",
+      "address": "Manzil Jizzax shahar Evonoskeda Kukmara do'koni",
+      "phone1": "+998 94 570 44 11",
+      "phone2": "+998 90 264 50 05",
+      "description": "Rasmiy KUKMARA JIZZAX nuqtasi: idishlar, oshxona aksessuarlari va joyida maslahat."
+    },
+    "googleMaps": "Google Maps'da Ochish"
+  },
+  "contact": {
+    "title": "KUKMARA JIZZAX Bilan Bog'laning",
+    "subtitle": "Qo'ng'iroq qiling yoki so'rov qoldiring, biz sizga mos mahsulotni tanlab beramiz",
+    "form": {
+      "title": "Buyurtma bo'yicha yordam kerakmi?",
+      "name": "Ismingiz",
+      "phone": "Telefon raqamingiz",
+      "question": "Savolingiz",
+      "questionPlaceholder": "Mahsulot, yetkazib berish yoki mavjudlik bo'yicha savolingizni yozing",
+      "submit": "Yuborish",
+      "success": "Xabar yuborildi! Tez orada siz bilan bog'lanamiz.",
+      "error": "Xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring."
+    },
+    "telegram": {
+      "title": "Saytdan yangi murojaat",
+      "name": "Ism",
+      "phone": "Telefon",
+      "date": "Sana"
+    },
+    "social": {
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "footer": {
+    "description": "Amaliy va zamonaviy oshxona uchun idish-tovoq hamda uy-ro'zg'or buyumlari do'koni.",
+    "copyright": "© 2026 KUKMARA JIZZAX. Barcha huquqlar himoyalangan.",
+    "tagline": "Idish-Tovoq Va Uy Buyumlari"
+  },
+  "language": {
+    "uz": "UZ",
+    "ru": "RU",
+    "en": "EN"
+  }
+}

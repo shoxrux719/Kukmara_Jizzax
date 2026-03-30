@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "name": "KUKMARA JIZZAX"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "branches": "Branches",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "KUKMARA JIZZAX",
+    "subtitle": "Cookware and home essentials store: frying pans, saucepans, kettles, thermoses, baskets, and kitchen accessories.",
+    "viewCollection": "View Our Address",
+    "contactUs": "Contact Us"
+  },
+  "products": {
+    "title": "Popular Categories",
+    "pans": {
+      "title": "Pans & Cookware Sets",
+      "description": "Durable non-stick and cast cookware for daily cooking at home or in professional kitchens."
+    },
+    "kettles": {
+      "title": "Kettles & Teapots",
+      "description": "Stylish kettles and teapots with comfortable handles and even heating for every tea break."
+    },
+    "thermoses": {
+      "title": "Thermoses & Thermal Containers",
+      "description": "Reliable thermal solutions that keep drinks and food hot or cold for long hours."
+    },
+    "homeItems": {
+      "title": "Kitchen & Home Accessories",
+      "description": "Storage baskets, serving items, and practical accessories that keep your kitchen organized."
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "KUKMARA JIZZAX provides quality cookware and home essentials for everyday use. We carefully select practical products that combine durability, comfort, and clean design.",
+    "quality": "Certified Quality",
+    "qualityDesc": "Heat-resistant materials and long service life",
+    "design": "Efficient Cooking",
+    "designDesc": "Products designed for fast and even heating",
+    "service": "Fast Delivery",
+    "serviceDesc": "Quick support, stock updates, and reliable shipping"
+  },
+  "branches": {
+    "title": "Our Address",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "branch1": {
+      "name": "KUKMARA JIZZAX Store",
+      "address": "Manzil Jizzax shahar Evonoskeda Kukmara do'koni",
+      "phone1": "+998 94 570 44 11",
+      "phone2": "+998 90 264 50 05",
+      "description": "Official KUKMARA JIZZAX point with cookware, kitchen accessories, and direct consultation."
+    },
+    "googleMaps": "Open in Google Maps"
+  },
+  "contact": {
+    "title": "Contact KUKMARA JIZZAX",
+    "subtitle": "Call us or send a request and we will help you choose the right products",
+    "form": {
+      "title": "Need help with your order?",
+      "name": "Your name",
+      "phone": "Your phone number",
+      "question": "Your question",
+      "questionPlaceholder": "Write your question about products, delivery, or availability",
+      "submit": "Send",
+      "success": "Message sent! We will contact you shortly.",
+      "error": "Something went wrong. Please try again."
+    },
+    "telegram": {
+      "title": "New request from website",
+      "name": "Name",
+      "phone": "Phone",
+      "date": "Date"
+    },
+    "social": {
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "footer": {
+    "description": "Cookware and home essentials store for practical and modern kitchens.",
+    "copyright": "© 2026 KUKMARA JIZZAX. All rights reserved.",
+    "tagline": "Cookware & Home Essentials"
+  },
+  "language": {
+    "uz": "UZ",
+    "ru": "RU",
+    "en": "EN"
+  }
+}
